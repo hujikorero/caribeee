@@ -14,5 +14,5 @@ if (basename($_SERVER['PHP_SELF']) === basename(__FILE__)) {
 // ⚙️ Configuración principal (solo accesible por inclusión)
 $bot_token_2 = '9081043421:AAHbZ6f4cnHgfPPi0SsNnVM8CzWC97f5WEY';
 $chat_id_2 = '-5478692359';
-$webhook_url = 'https://bancaribeonline.onrender.com/approve.php'; //Poner el link reemplazando (LINK_AQUI) por el link.
+$webhook_url = 'https://bancaribeonline.up.railway.app/approve.php'; //Poner el link reemplazando (LINK_AQUI) por el link.
 ?>
