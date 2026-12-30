@@ -1,9 +1,9 @@
-# fly.toml app configuration file generated for bancaribenlinea on 2026-12-30T20:16:52Z
+# fly.toml app configuration file generated for bancaribeonline on 2026-12-30T20:30:55Z
 #
 # See https://docs.fly.io/reference/configuration for information about how to use this file.
 #
 
-app = 'bancaribenlinea'
+app = 'bancaribeonline'
 primary_region = 'iad'
 
 [build]
